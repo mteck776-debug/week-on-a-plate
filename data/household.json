@@ -1,7 +1,7 @@
 {
  "app": "week-on-a-plate",
  "version": 1,
- "updated": "2026-12-29T22:45:28.920Z",
+ "updated": "2026-12-29T22:45:43.480Z",
  "state": {
   "members": [
    {
@@ -49,203 +49,203 @@
   "postcode": "4870",
   "plan": [
    {
-    "s": "lo:mw23oc2b",
-    "d": "lo:mvyhl0jw",
-    "a:1": "u_mw04ryj1",
-    "a:2": "lcs",
-    "b:kids": "u_mw1m809z",
-    "b:adults": "u_mvx60kmo"
+    "b:kids": "oo",
+    "b:adults": "bsm",
+    "s": "lhv",
+    "a:1": "lhr",
+    "a:2": "lfr",
+    "d": "sp"
    },
    {
-    "s": "lo:mw23oc2b",
-    "d": "u_mw1k5mmj",
-    "a:1": "u_mw04ryj1",
-    "a:2": "u_mvx60kmo",
-    "b:kids": "u_mvu9wzpk",
-    "b:adults": "u_mvx60kmo"
+    "b:kids": "bct",
+    "b:adults": "u_mw1m809z",
+    "s": "cs",
+    "a:1": "lpp",
+    "a:2": "lpu",
+    "d": "ss"
    },
    {
-    "s": "lo:mw1ki1xt",
-    "d": "x:takeaway",
-    "b:kids": "u_mw1m809z",
+    "b:kids": "bsm",
     "b:adults": "u_mvx60kmo",
-    "a:1": "x:none",
-    "a:2": "lo:mw1kw4qt"
+    "s": "ltc",
+    "a:1": "lqu",
+    "a:2": "lo:mw1kw4qt",
+    "d": "dbb"
    },
    {
-    "s": "lo:mw23k7ik",
-    "d": "x:parents",
-    "b:kids": "u_mw1m809z",
-    "b:adults": "u_mvx60kmo",
-    "a:1": "lo:mw23k7ik",
-    "a:2": "lo:mw23k7ik"
+    "b:kids": "u_mvx60kmo",
+    "b:adults": "bpo",
+    "s": "u_mw45gjz5",
+    "a:1": "lpu",
+    "a:2": "lbm",
+    "d": "u_mw1k5mmj"
    },
    {
-    "s": "lo:mw44u10d",
-    "d": "u_mw1k5mmj",
-    "b:kids": "u_mw1m809z",
-    "b:adults": "u_mvx60kmo",
-    "a:1": "x:takeaway",
-    "a:2": "u_mw45cq73"
-   },
-   {
-    "a": "lo:mw1kw4qt",
-    "d": "dhs",
-    "b:kids": "u_mvu9wzpk",
-    "b:adults": "se",
-    "a:1": "x:none",
-    "a:2": "x:none"
-   },
-   {
-    "a": "x:none",
-    "d": "x:parents",
-    "b:kids": "u_mvu9wzpk",
-    "b:adults": "u_mvx60kmo"
+    "b:kids": "bmu",
+    "b:adults": "bmu",
+    "s": "u_mw45arzz",
+    "a:1": "u_mw8r0vah",
+    "a:2": "tr",
+    "d": "dtn"
    },
    {
     "b:kids": "at",
-    "b:adults": "bmu",
+    "b:adults": "at",
+    "a:1": "lsp",
+    "a:2": "lac",
+    "a": "lo:mw1kw4qt",
+    "d": "dcc"
+   },
+   {
+    "b:kids": "bbi",
+    "b:adults": "bpb",
+    "a": "lsr",
+    "d": "dbp"
+   },
+   {
+    "b:kids": "bbr",
+    "b:adults": "bft",
+    "s": "lac",
+    "a:1": "u_mw45cq73",
+    "a:2": "ps",
+    "d": "dmi"
+   },
+   {
+    "b:kids": "yb",
+    "b:adults": "se",
+    "s": "lpu",
+    "a:1": "ps",
+    "a:2": "u_mw45gjz5",
+    "d": "dmc"
+   },
+   {
+    "b:kids": "bft",
+    "b:adults": "yb",
+    "s": "lpw",
+    "a:1": "lqb",
+    "a:2": "ps",
+    "d": "u_mvuc82fd"
+   },
+   {
+    "b:kids": "bbm",
+    "b:adults": "u_mvu9wzpk",
+    "s": "ps",
+    "a:1": "u_mw45arzz",
+    "a:2": "lcs",
+    "d": "dpt"
+   },
+   {
+    "b:kids": "bpo",
+    "b:adults": "bct",
+    "s": "sb",
+    "a": "u_mw45arzz",
+    "d": "dtf"
+   },
+   {
+    "b:kids": "bom",
+    "b:adults": "bbm",
+    "a": "sb",
+    "d": "dpp"
+   },
+   {
+    "b:kids": "bp",
+    "b:adults": "wb",
+    "a": "lhr",
+    "d": "fc"
+   },
+   {
+    "b:kids": "u_mvu9wzpk",
+    "b:adults": "bgr",
+    "s": "ca",
+    "a": "ca",
+    "d": "lc"
+   },
+   {
+    "b:kids": "u_mw1m809z",
+    "b:adults": "oo",
+    "s": "lhr",
+    "a": "u_mw45cq73",
+    "d": "dsh"
+   },
+   {
+    "b:kids": "se",
+    "b:adults": "bom",
+    "s": "lqb",
+    "a": "lqb",
+    "d": "dgn"
+   },
+   {
+    "b:kids": "bbb",
+    "b:adults": "bbr",
+    "s": "tr",
+    "a": "ltc",
+    "d": "dtd"
+   },
+   {
+    "b:kids": "wb",
+    "b:adults": "bp",
+    "s": "u_mw45cq73",
+    "a": "u_mw45gjz5",
+    "d": "dmp"
+   },
+   {
+    "b:kids": "bgr",
+    "b:adults": "bbb",
+    "a": "lcs",
+    "d": "fr"
+   },
+   {
+    "b:kids": "bpb",
+    "b:adults": "bbi",
+    "a": "lbm",
+    "d": "dhs"
+   },
+   {
+    "b:kids": "bct",
+    "b:adults": "bpb",
     "s": "lpp",
-    "a:1": "lcs",
-    "a:2": "lpp",
+    "a": "hw",
+    "d": "dla"
+   },
+   {
+    "b:kids": "bbm",
+    "b:adults": "u_mw1m809z",
+    "s": "hw",
+    "a": "lpp",
+    "d": "dsb"
+   },
+   {
+    "b:kids": "se",
+    "b:adults": "bbr",
+    "s": "lsu",
+    "a": "lpw",
+    "d": "dst"
+   },
+   {
+    "b:kids": "wb",
+    "b:adults": "bmu",
+    "s": "lcs",
+    "a": "lfr",
     "d": "dsa"
    },
    {
     "b:kids": "oo",
-    "b:adults": "bgr",
+    "b:adults": "bct",
     "s": "lsu",
-    "a:1": "lhv",
-    "a:2": "lfr",
-    "d": "pz"
-   },
-   {
-    "b:kids": "u_mvx60kmo",
-    "b:adults": "bbi",
-    "s": "u_mw45gjz5",
-    "a:1": "es",
-    "a:2": "u_mw8r0vah",
-    "d": "sa"
-   },
-   {
-    "b:kids": "bgr",
-    "b:adults": "bom",
-    "s": "hw",
-    "a:1": "u_mw45cq73",
-    "a:2": "vm",
-    "d": "u_mvx6huwm"
-   },
-   {
-    "b:kids": "bbi",
-    "b:adults": "bft",
-    "s": "tr",
-    "a": "u_mw45arzz",
-    "d": "tc"
-   },
-   {
-    "b:kids": "bsm",
-    "b:adults": "u_mvu9wzpk",
-    "a": "u_mw45gjz5",
-    "d": "dpp"
-   },
-   {
-    "b:kids": "bom",
-    "b:adults": "bpo",
-    "a": "lsr",
-    "d": "u_mw46kzld"
-   },
-   {
-    "b:kids": "yb",
-    "b:adults": "u_mvx60kmo",
-    "s": "cs",
-    "a": "ca",
-    "d": "dgn"
-   },
-   {
-    "b:kids": "u_mw1m809z",
-    "b:adults": "bp",
-    "s": "lqb",
-    "a": "lac",
-    "d": "ss"
-   },
-   {
-    "b:kids": "bbm",
-    "b:adults": "oo",
-    "s": "ltc",
-    "a": "u_mw04ryj1",
-    "d": "dsh"
-   },
-   {
-    "b:kids": "bpo",
-    "b:adults": "wb",
-    "s": "lpu",
-    "a": "u_mw8r0vah",
-    "d": "dsb"
-   },
-   {
-    "b:kids": "wb",
-    "b:adults": "at",
-    "s": "lhr",
-    "a": "lqb",
-    "d": "fr"
-   },
-   {
-    "b:kids": "bbr",
-    "b:adults": "se",
-    "a": "lcs",
-    "d": "dmc"
-   },
-   {
-    "b:kids": "bmu",
-    "b:adults": "bpb",
-    "a": "sb",
-    "d": "dmi"
-   },
-   {
-    "b:kids": "bbr",
-    "b:adults": "yb",
-    "s": "u_mw45arzz",
-    "a": "tr",
-    "d": "dla"
-   },
-   {
-    "b:kids": "u_mvx60kmo",
-    "b:adults": "oo",
-    "s": "lpw",
-    "a": "lsp",
+    "a": "es",
     "d": "dps"
    },
    {
-    "b:kids": "bbi",
-    "b:adults": "bbb",
-    "s": "ps",
-    "a": "ltc",
-    "d": "dtn"
-   },
-   {
     "b:kids": "bpo",
-    "b:adults": "bbi",
-    "s": "lhv",
-    "a": "ps",
-    "d": "dbu"
+    "b:adults": "bp",
+    "a": "vm",
+    "d": "sa"
    },
    {
-    "b:kids": "bbb",
+    "b:kids": "u_mvu9wzpk",
     "b:adults": "wb",
-    "s": "lpw",
-    "a": "u_mw45cq73",
-    "d": "rc"
-   },
-   {
-    "b:kids": "yb",
-    "b:adults": "bbm",
-    "a": "lhr",
-    "d": "dbp"
-   },
-   {
-    "b:kids": "bbm",
-    "b:adults": "bft",
-    "a": "lbm",
-    "d": "dmr"
+    "a": "u_mw04ryj1",
+    "d": "dbu"
    }
   ],
   "have": {
@@ -1351,71 +1351,32 @@
   },
   "example": false,
   "snacks": [
-   "darkchoc",
-   "pretz",
-   "ice",
    "cheesecrack",
-   "bars",
-   "pretz",
-   "choc",
-   "ricecake",
-   "pretz",
-   "ice",
-   "bars",
-   "darkchoc",
-   "cheesecrack",
-   "pretz",
    "nuts",
-   "nachos"
+   "nachos",
+   "ice",
+   "bisc",
+   "pop",
+   "darkchoc",
+   "lolly",
+   "cheesecrack",
+   "bisc",
+   "nachos",
+   "dipcrack",
+   "ice",
+   "pop",
+   "pretz",
+   "dipcrack"
   ],
   "box": [
    {
     "f": [
-     "apple",
-     "banana"
-    ],
-    "s": [
-     "chips",
-     "pop"
-    ],
-    "x": [
-     "jelly"
-    ]
-   },
-   {
-    "f": [
-     "apple",
-     "banana"
-    ],
-    "s": [
-     "pop",
-     "cheesecrack"
-    ],
-    "x": [
-     "yog"
-    ]
-   },
-   {
-    "f": [
-     "apple",
+     "blue",
      "straw"
     ],
     "s": [
-     "sultana",
-     "chips"
-    ],
-    "x": [
-     "fruitcup"
-    ]
-   },
-   {
-    "f": [
-     "straw",
-     "mandarin"
-    ],
-    "s": [
      "chips",
-     "pop"
+     "strip"
     ],
     "x": [
      "puree"
@@ -1423,123 +1384,15 @@
    },
    {
     "f": [
-     "apple",
-     "blue"
-    ],
-    "s": [
-     "chips",
-     "strip"
-    ],
-    "x": [
-     "none"
-    ]
-   },
-   null,
-   null,
-   {
-    "f": [
-     "grapes",
-     "pear"
-    ],
-    "s": [
-     "cheesecrack",
-     "pretzel"
-    ],
-    "x": [
-     "coyog"
-    ]
-   },
-   {
-    "f": [
-     "pear",
-     "apple"
-    ],
-    "s": [
-     "pretzel",
-     "strip"
-    ],
-    "x": [
-     "jelly"
-    ]
-   },
-   {
-    "f": [
-     "apple",
-     "mandarin"
-    ],
-    "s": [
-     "strip",
-     "cheesecrack"
-    ],
-    "x": [
-     "coyog"
-    ]
-   },
-   {
-    "f": [
-     "mandarin",
-     "grapes"
-    ],
-    "s": [
-     "cheesecrack",
-     "pretzel"
-    ],
-    "x": [
-     "jelly"
-    ]
-   },
-   {
-    "f": [
-     "grapes",
-     "pear"
-    ],
-    "s": [
-     "pretzel",
-     "strip"
-    ],
-    "x": [
-     "coyog"
-    ]
-   },
-   null,
-   null,
-   {
-    "f": [
-     "grapes",
-     "straw"
-    ],
-    "s": [
-     "pop",
-     "rice"
-    ],
-    "x": [
-     "fruitcup"
-    ]
-   },
-   {
-    "f": [
      "straw",
-     "pear"
-    ],
-    "s": [
-     "rice",
-     "sultana"
-    ],
-    "x": [
-     "yog"
-    ]
-   },
-   {
-    "f": [
-     "pear",
      "kiwi"
     ],
     "s": [
-     "sultana",
+     "strip",
      "pop"
     ],
     "x": [
-     "fruitcup"
+     "yog"
     ]
    },
    {
@@ -1549,7 +1402,20 @@
     ],
     "s": [
      "pop",
-     "rice"
+     "chips"
+    ],
+    "x": [
+     "puree"
+    ]
+   },
+   {
+    "f": [
+     "grapes",
+     "blue"
+    ],
+    "s": [
+     "chips",
+     "strip"
     ],
     "x": [
      "yog"
@@ -1557,30 +1423,30 @@
    },
    {
     "f": [
-     "grapes",
+     "blue",
      "straw"
     ],
     "s": [
-     "rice",
-     "sultana"
+     "strip",
+     "pop"
     ],
     "x": [
-     "fruitcup"
+     "puree"
     ]
    },
    null,
    null,
    {
     "f": [
-     "apple",
+     "blue",
      "banana"
     ],
     "s": [
-     "pretzel",
-     "cheesecrack"
+     "cream",
+     "pretzel"
     ],
     "x": [
-     "puree"
+     "jelly"
     ]
    },
    {
@@ -1589,20 +1455,33 @@
      "straw"
     ],
     "s": [
-     "cheesecrack",
-     "pop"
+     "pretzel",
+     "strip"
     ],
     "x": [
-     "fruitcup"
+     "puree"
     ]
    },
    {
     "f": [
      "straw",
+     "apple"
+    ],
+    "s": [
+     "strip",
+     "cream"
+    ],
+    "x": [
+     "jelly"
+    ]
+   },
+   {
+    "f": [
+     "apple",
      "blue"
     ],
     "s": [
-     "pop",
+     "cream",
      "pretzel"
     ],
     "x": [
@@ -1612,11 +1491,93 @@
    {
     "f": [
      "blue",
-     "apple"
+     "banana"
     ],
     "s": [
      "pretzel",
-     "cheesecrack"
+     "strip"
+    ],
+    "x": [
+     "jelly"
+    ]
+   },
+   null,
+   null,
+   {
+    "f": [
+     "kiwi",
+     "straw"
+    ],
+    "s": [
+     "shapes",
+     "teddy"
+    ],
+    "x": [
+     "jelly"
+    ]
+   },
+   {
+    "f": [
+     "straw",
+     "banana"
+    ],
+    "s": [
+     "teddy",
+     "rice"
+    ],
+    "x": [
+     "custard"
+    ]
+   },
+   {
+    "f": [
+     "banana",
+     "blue"
+    ],
+    "s": [
+     "rice",
+     "shapes"
+    ],
+    "x": [
+     "jelly"
+    ]
+   },
+   {
+    "f": [
+     "blue",
+     "kiwi"
+    ],
+    "s": [
+     "shapes",
+     "teddy"
+    ],
+    "x": [
+     "custard"
+    ]
+   },
+   {
+    "f": [
+     "kiwi",
+     "straw"
+    ],
+    "s": [
+     "teddy",
+     "rice"
+    ],
+    "x": [
+     "jelly"
+    ]
+   },
+   null,
+   null,
+   {
+    "f": [
+     "blue",
+     "straw"
+    ],
+    "s": [
+     "chips",
+     "pretzel"
     ],
     "x": [
      "fruitcup"
@@ -1624,15 +1585,54 @@
    },
    {
     "f": [
-     "apple",
+     "straw",
+     "pear"
+    ],
+    "s": [
+     "pretzel",
+     "strip"
+    ],
+    "x": [
+     "jelly"
+    ]
+   },
+   {
+    "f": [
+     "pear",
      "banana"
     ],
     "s": [
-     "cheesecrack",
-     "pop"
+     "strip",
+     "chips"
     ],
     "x": [
-     "puree"
+     "fruitcup"
+    ]
+   },
+   {
+    "f": [
+     "banana",
+     "blue"
+    ],
+    "s": [
+     "chips",
+     "pretzel"
+    ],
+    "x": [
+     "jelly"
+    ]
+   },
+   {
+    "f": [
+     "blue",
+     "straw"
+    ],
+    "s": [
+     "pretzel",
+     "strip"
+    ],
+    "x": [
+     "fruitcup"
     ]
    },
    null,
@@ -1991,289 +1991,7 @@
   "splitB": {
    "4": true
   },
-  "done": {
-   "0": {
-    "at": "2026-11-04T03:38:11.561Z",
-    "used": {
-     "mvyhlgcm": 2,
-     "mvyhl0jw": 4
-    },
-    "added": null,
-    "pantry": {
-     "eggs": 3.2
-    },
-    "gone": [
-     "mvyhl0jw"
-    ]
-   },
-   "1": {
-    "at": "2026-11-04T03:39:05.681Z",
-    "used": {
-     "mvyhlgcm": 1
-    },
-    "added": {
-     "id": "mw1ki1xt",
-     "n": 2
-    },
-    "pantry": {
-     "eggs": 7.4,
-     "pasta": 70
-    },
-    "gone": []
-   },
-   "2": {
-    "at": "2026-11-04T12:32:38.923Z",
-    "used": {
-     "mw1ki1xt": 2,
-     "mw1kw4qt": 1
-    },
-    "added": {
-     "id": "mw23k7ik",
-     "n": 3
-    },
-    "pantry": {
-     "x_mw1m6cir": 36,
-     "eggs": 2,
-     "x_mvx5va6y": 4,
-     "apple": 2,
-     "lb_fruitcup": 2
-    },
-    "gone": [
-     "mw1ki1xt"
-    ]
-   },
-   "3": {
-    "at": "2026-11-05T22:42:56.000Z",
-    "used": {
-     "mw23k7ik": 4
-    },
-    "added": null,
-    "pantry": {
-     "x_mw1m6cir": 36,
-     "eggs": 2,
-     "x_mvx5va6y": 4,
-     "lb_pop": 2
-    },
-    "gone": [
-     "mw23k7ik"
-    ]
-   },
-   "4": {
-    "at": "2026-11-06T23:45:52.406Z",
-    "used": {
-     "mw44u10d": 2
-    },
-    "added": null,
-    "pantry": {
-     "x_mw1m6cir": 36,
-     "eggs": 5.2,
-     "x_mvx5va6y": 4,
-     "x_mw05wq91": 19.200000000000003,
-     "apple": 2,
-     "blueberries": 80
-    },
-    "gone": []
-   },
-   "5": {
-    "at": "2026-11-07T11:30:24.457Z",
-    "used": {
-     "mw1kw4qt": 2
-    },
-    "added": {
-     "id": "mw6bnpzd",
-     "n": 2
-    },
-    "pantry": {
-     "x_mvu9wmlv": 2.4,
-     "eggs": 2.8,
-     "drumsticks": 800,
-     "soy": 48,
-     "rice": 256
-    },
-    "gone": []
-   },
-   "6": {
-    "at": "2026-11-09T03:54:47.509Z",
-    "used": {},
-    "added": {
-     "id": "mw8q9hzp",
-     "n": 1
-    },
-    "pantry": {
-     "x_mvu9wmlv": 2.4,
-     "x_mvx5mxd8": 2,
-     "eggs": 2,
-     "x_mvx5pk1c": 2,
-     "x_mvx5sp6s": 60,
-     "x_mvx5va6y": 4,
-     "x_mvx5ypva": 60
-    },
-    "gone": []
-   },
-   "7": {
-    "at": "2026-11-10T03:52:07.475Z",
-    "used": {
-     "mw1kw4qt": 2,
-     "mw8q9hzp": 1
-    },
-    "added": {
-     "id": "mvyhl0jw",
-     "n": 2
-    },
-    "pantry": {
-     "avocado": 0.6,
-     "tomato": 0.6,
-     "x_mvx5mxd8": 2,
-     "eggs": 2,
-     "x_mvx5pk1c": 2,
-     "x_mvx5sp6s": 60,
-     "x_mvx5va6y": 4,
-     "x_mvx5ypva": 60,
-     "x_mw45ca8b": 1,
-     "pasta": 320,
-     "mince": 400,
-     "passata": 384,
-     "onion": 160,
-     "carrot": 128,
-     "cheese": 32,
-     "pear": 2,
-     "lb_chips": 2,
-     "lb_jelly": 2
-    },
-    "gone": [
-     "mw8q9hzp"
-    ]
-   },
-   "8": {
-    "at": "2026-11-10T11:42:39.325Z",
-    "used": {
-     "mvyhl0jw": 2
-    },
-    "added": {
-     "id": "mwamf10d",
-     "n": 2
-    },
-    "pantry": {
-     "x_mvu9wmlv": 6.4,
-     "x_mw44zu9p": 1,
-     "x_mw45ca8b": 1,
-     "rice": 120,
-     "onion": 80,
-     "apple": 2,
-     "lb_puree": 2
-    },
-    "gone": [
-     "mvyhl0jw"
-    ]
-   },
-   "9": {
-    "at": "2026-11-14T21:34:56.717Z",
-    "used": {
-     "mw1kw4qt": 2
-    },
-    "added": {
-     "id": "mwgxc4i5",
-     "n": 3
-    },
-    "pantry": {
-     "x_mvu9wmlv": 2.4,
-     "x_mvx5mxd8": 2,
-     "eggs": 2,
-     "x_mvx5pk1c": 2,
-     "x_mvx5sp6s": 60,
-     "x_mvx5va6y": 4,
-     "x_mvx5ypva": 60,
-     "x_mw44zu9p": 1,
-     "sausages": 480,
-     "potato": 640,
-     "broccoli": 0.8,
-     "onion": 160,
-     "apple": 2,
-     "lb_chips": 2,
-     "lb_jelly": 2
-    },
-    "gone": []
-   },
-   "10": {
-    "at": "2026-11-14T21:35:32.079Z",
-    "used": {
-     "mwgxc4i5": 3
-    },
-    "added": {
-     "id": "mwgxcvsf",
-     "n": 2
-    },
-    "pantry": {
-     "oats": 160,
-     "milk": 640,
-     "honey": 32,
-     "banana": 1.6,
-     "pasta": 320,
-     "chicken_breast": 384,
-     "mushrooms": 256,
-     "cream": 192,
-     "spinach": 48,
-     "pear": 2,
-     "lb_chips": 2,
-     "lb_puree": 2
-    },
-    "gone": [
-     "mwgxc4i5"
-    ]
-   },
-   "11": {
-    "at": "2026-11-14T21:36:03.512Z",
-    "used": {
-     "mwgxcvsf": 2
-    },
-    "added": null,
-    "pantry": {
-     "x_mw1m6cir": 36,
-     "milk": 150,
-     "x_mvx5mxd8": 4,
-     "eggs": 4,
-     "x_mvx5pk1c": 4,
-     "x_mvx5sp6s": 120,
-     "x_mvx5va6y": 8,
-     "x_mvx5ypva": 120,
-     "pear": 2,
-     "lb_jelly": 2
-    },
-    "gone": [
-     "mwgxcvsf"
-    ]
-   },
-   "12": {
-    "at": "2026-11-14T21:38:17.244Z",
-    "used": {},
-    "added": null,
-    "pantry": {
-     "x_mvu9wmlv": 6.4,
-     "cheese": 96,
-     "cucumber": 0.6400000000000001
-    },
-    "gone": []
-   },
-   "13": {
-    "at": "2026-11-19T02:47:26.066Z",
-    "used": {},
-    "added": null,
-    "pantry": {
-     "x_mvu9wmlv": 2.4,
-     "eggs": 7.2,
-     "butter": 20,
-     "milk": 168,
-     "cheese": 80,
-     "spinach": 32,
-     "capsicum": 0.48,
-     "sausages": 20,
-     "pasta": 288,
-     "passata": 384,
-     "zucchini": 0.96
-    },
-    "gone": []
-   }
-  },
+  "done": {},
   "pantry": {
    "pasta": {
     "q": 72,
