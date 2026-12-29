@@ -1,7 +1,7 @@
 {
  "app": "week-on-a-plate",
  "version": 1,
- "updated": "2026-12-29T22:45:26.428Z",
+ "updated": "2026-12-29T22:45:28.920Z",
  "state": {
   "members": [
    {
@@ -42,7 +42,7 @@
    "adultLunch": true,
    "snackCount": 4,
    "lunchKit": true,
-   "weeks": 1,
+   "weeks": 4,
    "splitBreakfast": true,
    "adultKit": false
   },
@@ -101,6 +101,151 @@
     "d": "x:parents",
     "b:kids": "u_mvu9wzpk",
     "b:adults": "u_mvx60kmo"
+   },
+   {
+    "b:kids": "at",
+    "b:adults": "bmu",
+    "s": "lpp",
+    "a:1": "lcs",
+    "a:2": "lpp",
+    "d": "dsa"
+   },
+   {
+    "b:kids": "oo",
+    "b:adults": "bgr",
+    "s": "lsu",
+    "a:1": "lhv",
+    "a:2": "lfr",
+    "d": "pz"
+   },
+   {
+    "b:kids": "u_mvx60kmo",
+    "b:adults": "bbi",
+    "s": "u_mw45gjz5",
+    "a:1": "es",
+    "a:2": "u_mw8r0vah",
+    "d": "sa"
+   },
+   {
+    "b:kids": "bgr",
+    "b:adults": "bom",
+    "s": "hw",
+    "a:1": "u_mw45cq73",
+    "a:2": "vm",
+    "d": "u_mvx6huwm"
+   },
+   {
+    "b:kids": "bbi",
+    "b:adults": "bft",
+    "s": "tr",
+    "a": "u_mw45arzz",
+    "d": "tc"
+   },
+   {
+    "b:kids": "bsm",
+    "b:adults": "u_mvu9wzpk",
+    "a": "u_mw45gjz5",
+    "d": "dpp"
+   },
+   {
+    "b:kids": "bom",
+    "b:adults": "bpo",
+    "a": "lsr",
+    "d": "u_mw46kzld"
+   },
+   {
+    "b:kids": "yb",
+    "b:adults": "u_mvx60kmo",
+    "s": "cs",
+    "a": "ca",
+    "d": "dgn"
+   },
+   {
+    "b:kids": "u_mw1m809z",
+    "b:adults": "bp",
+    "s": "lqb",
+    "a": "lac",
+    "d": "ss"
+   },
+   {
+    "b:kids": "bbm",
+    "b:adults": "oo",
+    "s": "ltc",
+    "a": "u_mw04ryj1",
+    "d": "dsh"
+   },
+   {
+    "b:kids": "bpo",
+    "b:adults": "wb",
+    "s": "lpu",
+    "a": "u_mw8r0vah",
+    "d": "dsb"
+   },
+   {
+    "b:kids": "wb",
+    "b:adults": "at",
+    "s": "lhr",
+    "a": "lqb",
+    "d": "fr"
+   },
+   {
+    "b:kids": "bbr",
+    "b:adults": "se",
+    "a": "lcs",
+    "d": "dmc"
+   },
+   {
+    "b:kids": "bmu",
+    "b:adults": "bpb",
+    "a": "sb",
+    "d": "dmi"
+   },
+   {
+    "b:kids": "bbr",
+    "b:adults": "yb",
+    "s": "u_mw45arzz",
+    "a": "tr",
+    "d": "dla"
+   },
+   {
+    "b:kids": "u_mvx60kmo",
+    "b:adults": "oo",
+    "s": "lpw",
+    "a": "lsp",
+    "d": "dps"
+   },
+   {
+    "b:kids": "bbi",
+    "b:adults": "bbb",
+    "s": "ps",
+    "a": "ltc",
+    "d": "dtn"
+   },
+   {
+    "b:kids": "bpo",
+    "b:adults": "bbi",
+    "s": "lhv",
+    "a": "ps",
+    "d": "dbu"
+   },
+   {
+    "b:kids": "bbb",
+    "b:adults": "wb",
+    "s": "lpw",
+    "a": "u_mw45cq73",
+    "d": "rc"
+   },
+   {
+    "b:kids": "yb",
+    "b:adults": "bbm",
+    "a": "lhr",
+    "d": "dbp"
+   },
+   {
+    "b:kids": "bbm",
+    "b:adults": "bft",
+    "a": "lbm",
+    "d": "dmr"
    }
   ],
   "have": {
@@ -1209,7 +1354,19 @@
    "darkchoc",
    "pretz",
    "ice",
-   "cheesecrack"
+   "cheesecrack",
+   "bars",
+   "pretz",
+   "choc",
+   "ricecake",
+   "pretz",
+   "ice",
+   "bars",
+   "darkchoc",
+   "cheesecrack",
+   "pretz",
+   "nuts",
+   "nachos"
   ],
   "box": [
    {
@@ -1275,6 +1432,207 @@
     ],
     "x": [
      "none"
+    ]
+   },
+   null,
+   null,
+   {
+    "f": [
+     "grapes",
+     "pear"
+    ],
+    "s": [
+     "cheesecrack",
+     "pretzel"
+    ],
+    "x": [
+     "coyog"
+    ]
+   },
+   {
+    "f": [
+     "pear",
+     "apple"
+    ],
+    "s": [
+     "pretzel",
+     "strip"
+    ],
+    "x": [
+     "jelly"
+    ]
+   },
+   {
+    "f": [
+     "apple",
+     "mandarin"
+    ],
+    "s": [
+     "strip",
+     "cheesecrack"
+    ],
+    "x": [
+     "coyog"
+    ]
+   },
+   {
+    "f": [
+     "mandarin",
+     "grapes"
+    ],
+    "s": [
+     "cheesecrack",
+     "pretzel"
+    ],
+    "x": [
+     "jelly"
+    ]
+   },
+   {
+    "f": [
+     "grapes",
+     "pear"
+    ],
+    "s": [
+     "pretzel",
+     "strip"
+    ],
+    "x": [
+     "coyog"
+    ]
+   },
+   null,
+   null,
+   {
+    "f": [
+     "grapes",
+     "straw"
+    ],
+    "s": [
+     "pop",
+     "rice"
+    ],
+    "x": [
+     "fruitcup"
+    ]
+   },
+   {
+    "f": [
+     "straw",
+     "pear"
+    ],
+    "s": [
+     "rice",
+     "sultana"
+    ],
+    "x": [
+     "yog"
+    ]
+   },
+   {
+    "f": [
+     "pear",
+     "kiwi"
+    ],
+    "s": [
+     "sultana",
+     "pop"
+    ],
+    "x": [
+     "fruitcup"
+    ]
+   },
+   {
+    "f": [
+     "kiwi",
+     "grapes"
+    ],
+    "s": [
+     "pop",
+     "rice"
+    ],
+    "x": [
+     "yog"
+    ]
+   },
+   {
+    "f": [
+     "grapes",
+     "straw"
+    ],
+    "s": [
+     "rice",
+     "sultana"
+    ],
+    "x": [
+     "fruitcup"
+    ]
+   },
+   null,
+   null,
+   {
+    "f": [
+     "apple",
+     "banana"
+    ],
+    "s": [
+     "pretzel",
+     "cheesecrack"
+    ],
+    "x": [
+     "puree"
+    ]
+   },
+   {
+    "f": [
+     "banana",
+     "straw"
+    ],
+    "s": [
+     "cheesecrack",
+     "pop"
+    ],
+    "x": [
+     "fruitcup"
+    ]
+   },
+   {
+    "f": [
+     "straw",
+     "blue"
+    ],
+    "s": [
+     "pop",
+     "pretzel"
+    ],
+    "x": [
+     "puree"
+    ]
+   },
+   {
+    "f": [
+     "blue",
+     "apple"
+    ],
+    "s": [
+     "pretzel",
+     "cheesecrack"
+    ],
+    "x": [
+     "fruitcup"
+    ]
+   },
+   {
+    "f": [
+     "apple",
+     "banana"
+    ],
+    "s": [
+     "cheesecrack",
+     "pop"
+    ],
+    "x": [
+     "puree"
     ]
    },
    null,
