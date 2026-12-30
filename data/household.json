@@ -1,7 +1,7 @@
 {
  "app": "week-on-a-plate",
  "version": 1,
- "updated": "2026-12-30T00:41:11.379Z",
+ "updated": "2026-12-30T00:41:13.285Z",
  "state": {
   "members": [
    {
@@ -1636,7 +1636,7 @@
   "done": {},
   "pantry": {
    "pasta": {
-    "q": 72,
+    "q": 1072,
     "since": "2026-11-03"
    },
    "rice": {
@@ -1901,7 +1901,7 @@
    "oats": 750,
    "tacoseas": 35,
    "tacoshells": 12,
-   "pasta": 500,
+   "pasta": 1500,
    "bakedbeans": 840,
    "tuna": 95,
    "beans": 400,
