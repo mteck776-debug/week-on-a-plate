@@ -1,7 +1,7 @@
 {
  "app": "week-on-a-plate",
  "version": 1,
- "updated": "2026-12-30T00:40:21.814Z",
+ "updated": "2026-12-30T00:40:23.384Z",
  "state": {
   "members": [
    {
@@ -1811,10 +1811,6 @@
     "q": 144,
     "since": "2026-11-08"
    },
-   "lettuce": {
-    "q": 2,
-    "since": "2026-11-08"
-   },
    "cucumber": {
     "q": 0.3599999999999999,
     "since": "2026-11-08"
@@ -1952,7 +1948,6 @@
    "spinach": 120,
    "broccoli": 1,
    "mushrooms": 400,
-   "lettuce": 2,
    "cucumber": 1,
    "capsicum": 1,
    "pear": 6,
