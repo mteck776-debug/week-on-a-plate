@@ -1,7 +1,7 @@
 {
  "app": "week-on-a-plate",
  "version": 1,
- "updated": "2026-12-30T00:41:13.285Z",
+ "updated": "2026-12-30T00:41:16.466Z",
  "state": {
   "members": [
    {
@@ -1827,10 +1827,6 @@
     "q": 18.8,
     "since": "2026-11-08"
    },
-   "oats": {
-    "q": 590,
-    "since": "2026-11-08"
-   },
    "tacoseas": {
     "q": 35,
     "since": "2026-11-08"
@@ -1878,6 +1874,10 @@
    "butter": {
     "q": 250,
     "since": "2026-12-30"
+   },
+   "oats": {
+    "q": 750,
+    "since": "2026-12-30"
    }
   },
   "bought": {
@@ -1898,7 +1898,6 @@
    "sausages": 500,
    "milk": 2000,
    "eggs": 36,
-   "oats": 750,
    "tacoseas": 35,
    "tacoshells": 12,
    "pasta": 1500,
@@ -1912,7 +1911,8 @@
    "sn_bisc": 1,
    "lb_puree": 6,
    "carrot": 1000,
-   "butter": 250
+   "butter": 250,
+   "oats": 750
   }
  }
 }
