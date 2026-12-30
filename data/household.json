@@ -1,7 +1,7 @@
 {
  "app": "week-on-a-plate",
  "version": 1,
- "updated": "2026-12-30T00:40:59.137Z",
+ "updated": "2026-12-30T00:41:03.678Z",
  "state": {
   "members": [
    {
@@ -1851,10 +1851,6 @@
     "q": 95,
     "since": "2026-11-08"
    },
-   "corn": {
-    "q": 420,
-    "since": "2026-11-08"
-   },
    "beans": {
     "q": 400,
     "since": "2026-11-08"
@@ -1869,14 +1865,6 @@
    },
    "berries": {
     "q": 500,
-    "since": "2026-11-08"
-   },
-   "honey": {
-    "q": 468,
-    "since": "2026-11-08"
-   },
-   "x_mvx5ypva": {
-    "q": 700,
     "since": "2026-11-08"
    },
    "sn_bisc": {
@@ -1921,14 +1909,11 @@
    "passata": 1400,
    "bakedbeans": 840,
    "tuna": 95,
-   "corn": 420,
    "beans": 400,
    "dg_can": 7,
    "cream": 300,
    "x_mw45ca8b": 2,
    "berries": 500,
-   "honey": 500,
-   "x_mvx5ypva": 1000,
    "sn_bisc": 1,
    "lb_puree": 6,
    "carrot": 1000,
