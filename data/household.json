@@ -1,7 +1,7 @@
 {
  "app": "week-on-a-plate",
  "version": 1,
- "updated": "2026-12-30T00:40:34.972Z",
+ "updated": "2026-12-30T00:40:38.021Z",
  "state": {
   "members": [
    {
@@ -1871,10 +1871,6 @@
     "q": 108,
     "since": "2026-11-08"
    },
-   "x_mvx5sp6s": {
-    "q": 100,
-    "since": "2026-11-08"
-   },
    "berries": {
     "q": 500,
     "since": "2026-11-08"
@@ -1901,10 +1897,6 @@
    },
    "x_mvx5pk1c": {
     "q": 6,
-    "since": "2026-11-08"
-   },
-   "butter": {
-    "q": 230,
     "since": "2026-11-08"
    },
    "carrot": {
@@ -1944,7 +1936,6 @@
    "cream": 300,
    "x_mw45ca8b": 2,
    "cheese": 500,
-   "x_mvx5sp6s": 400,
    "berries": 500,
    "honey": 500,
    "x_mvx5ypva": 1000,
@@ -1952,7 +1943,6 @@
    "lb_puree": 6,
    "breadrolls": 6,
    "x_mvx5pk1c": 16,
-   "butter": 250,
    "carrot": 1000
   }
  }
