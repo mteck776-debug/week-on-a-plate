@@ -1,7 +1,7 @@
 {
  "app": "week-on-a-plate",
  "version": 1,
- "updated": "2026-12-30T00:41:03.678Z",
+ "updated": "2026-12-30T00:41:11.379Z",
  "state": {
   "members": [
    {
@@ -1839,10 +1839,6 @@
     "q": 12,
     "since": "2026-11-08"
    },
-   "passata": {
-    "q": 632,
-    "since": "2026-11-08"
-   },
    "bakedbeans": {
     "q": 840,
     "since": "2026-11-08"
@@ -1906,7 +1902,6 @@
    "tacoseas": 35,
    "tacoshells": 12,
    "pasta": 500,
-   "passata": 1400,
    "bakedbeans": 840,
    "tuna": 95,
    "beans": 400,
